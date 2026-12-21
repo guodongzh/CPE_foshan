@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?ccsproject version="1.0"?>
+<projectOptions>
+	<ccsVersion value="12.2.0"/>
+	<deviceVariant value="Cortex R.AM64x"/>
+	<deviceFamily value="TMS470"/>
+	<deviceEndianness value="little"/>
+	<codegenToolVersion value="TICLANG_2.1.2.LTS"/>
+	<isElfFormat value="true"/>
+	<connection value="common/targetdb/connections/TIXDS110_Connection.xml"/>
+	<rts value=""/>
+	<createSlaveProjects value=""/>
+	<ignoreDefaultDeviceSettings value="true"/>
+	<ignoreDefaultCCSSettings value="true"/>
+	<templateProperties value="id=example.projectspec.enet_icssg_tcpserver_am64x-evm_r5fss0-0_freertos_ti-arm-clang"/>
+	<origin value="F:/02_Work/01_DepCode/Dep_AM6442/CCS/CPEMC_1A/Function_Project/test/CPEMC_1A_R0_debug_230906"/>
+	<filesToOpen value=""/>
+	<isTargetManual value="true"/>
+	<sourceLookupPath value=""/>
+</projectOptions>

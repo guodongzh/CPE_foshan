@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?><cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+	<storageModule moduleId="org.eclipse.cdt.core.settings">
+		<cconfiguration id="com.ti.ccstudio.buildDefinitions.TMS470.Debug.479485251.524061159.1129714903">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.ti.ccstudio.buildDefinitions.TMS470.Debug.479485251.524061159.1129714903" moduleId="org.eclipse.cdt.core.settings" name="Debug">
+				<externalSettings/>
+				<extensions>
+					<extension id="com.ti.ccstudio.binaryparser.CoffParser" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="com.ti.ccstudio.errorparser.CoffErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="com.ti.ccstudio.errorparser.SysConfigErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactExtension="out" artifactName="${ProjName}" buildProperties="" cleanCommand="${CG_CLEAN_CMD}" description="" id="com.ti.ccstudio.buildDefinitions.TMS470.Debug.479485251.524061159.1129714903" name="Debug" parent="com.ti.ccstudio.buildDefinitions.TMS470.Debug" postbuildStep="$(MAKE) -C ${CCS_PROJECT_DIR} -f ../../CPEMC_2A/tools/make_image.mk PROFILE=${ConfigName} OUTNAME=${BuildArtifactFileBaseName} CORE_ID=6 TOOL_PATH=../../CPEMC_2A/tools all;" prebuildStep="$(MAKE) -C ${CCS_PROJECT_DIR}/../../CPEMC_2A -f update_code_version.mk PROJECT_DIR=${CCS_PROJECT_DIR} PROFILE=${ConfigName};">
+					<folderInfo id="com.ti.ccstudio.buildDefinitions.TMS470.Debug.479485251.524061159.1129714903." name="/" resourcePath="">
+						<toolChain id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.DebugToolchain.1141240149" name="TI Build Tools" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.DebugToolchain" targetTool="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.linkerDebug.1851282263">
+							<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.core.OPT_TAGS.236680534" superClass="com.ti.ccstudio.buildDefinitions.core.OPT_TAGS" valueType="stringList">
+								<listOptionValue builtIn="false" value="DEVICE_CONFIGURATION_ID=Cortex R.AM64x"/>
+								<listOptionValue builtIn="false" value="DEVICE_CORE_ID=MAIN_PULSAR_Cortex_R5_0_0"/>
+								<listOptionValue builtIn="false" value="DEVICE_ENDIANNESS=little"/>
+								<listOptionValue builtIn="false" value="OUTPUT_FORMAT=ELF"/>
+								<listOptionValue builtIn="false" value="RUNTIME_SUPPORT_LIBRARY="/>
+								<listOptionValue builtIn="false" value="CCS_MBS_VERSION=6.1.3"/>
+								<listOptionValue builtIn="false" value="PRODUCTS="/>
+								<listOptionValue builtIn="false" value="LINKER_COMMAND_FILE=linker.cmd"/>
+								<listOptionValue builtIn="false" value="PRODUCT_MACRO_IMPORTS={}"/>
+								<listOptionValue builtIn="false" value="OUTPUT_TYPE=executable"/>
+							</option>
+							<option id="com.ti.ccstudio.buildDefinitions.core.OPT_CODEGEN_VERSION.1313394342" name="Compiler version" superClass="com.ti.ccstudio.buildDefinitions.core.OPT_CODEGEN_VERSION" value="TICLANG_2.1.3.LTS" valueType="string"/>
+							<targetPlatform id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.targetPlatformDebug.1432026468" name="Platform" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.targetPlatformDebug"/>
+							<builder arguments="-j 32 -s" buildPath="${BuildDirectory}" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.builderDebug.1581401510" keepEnvironmentInBuildfile="false" name="GNU Make" parallelBuildOn="true" parallelizationNumber="optimal" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.builderDebug"/>
+							<tool id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.compilerDebug.2146589412" name="Arm Compiler" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.compilerDebug">
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MCPU.1570664861" name="Select ARM processor variant (-mcpu)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MCPU" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MCPU.cortex-r5" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MFLOAT_ABI.1086143603" name="Select assumed floating-point ABI (-mfloat-abi)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MFLOAT_ABI" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MFLOAT_ABI.hard" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MFPU.1115338030" name="Select floating-point hardware processor (-mfpu)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MFPU" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MFPU.vfpv3-d16" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.ENDIAN_NESS__BIG_LITTLE.461993718" name="Endian-ness (big/little) [See 'General' page to edit]" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.ENDIAN_NESS__BIG_LITTLE" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.ENDIAN_NESS__BIG_LITTLE.MLITTLE_ENDIAN" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.SELECT_PROCESSOR_MODE__ARM_THUMB.1118999430" name="Select processor mode (arm/thumb)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.SELECT_PROCESSOR_MODE__ARM_THUMB" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.SELECT_PROCESSOR_MODE__ARM_THUMB.MTHUMB" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.OPT_LEVEL.2048360459" name="Select optimization paradigm/level (-O)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.OPT_LEVEL" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.OPT_LEVEL.0" valueType="enumerated"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.INCLUDE_PATH.944961073" name="Add dir to #include search path (-I)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.INCLUDE_PATH" valueType="includePath">
+									<listOptionValue builtIn="false" value="${CG_TOOL_ROOT}/include/c"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/app"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/linker"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/board"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/board/multiCoreEeprom"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/board/multiCoreFlash"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/board/uart"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/bsp/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/drivers"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/drivers/hw_include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/kernel"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/kernel/dpl"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/kernel/nortos/dpl"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/analog_data_samp/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/can_ipc/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/enet_ipc/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/file_system/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/interrupt/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/ipc_common/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/led/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/net_protocol_prog/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/pcie/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/report_manage/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/setting_manage/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/setpoint_manager/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/irig_b/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/platform/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/common_func_sub_prog/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/net_storm_filter/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/ecc_aggregators/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/cfg_file_prase/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/spi/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/wdg_monitor/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/ipc_data_drv/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/DIO_lib_prog"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/DIO_lib_prog/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/SpecialFWLib/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PlatformCommIntf_lib/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode/inc"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode/platform"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode/platform/tcp"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode/platform/oem"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode/net_interface"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode/flash_interface"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/SmartPLC/inc"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/SmartPLC/platform/inc"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.DEFINE.1006760183" name="Pre-define NAME (-D)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.DEFINE" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="SOC_AM64X"/>
+									<listOptionValue builtIn="false" value="CPU_PLATFORM_TI6442"/>
+									<listOptionValue builtIn="false" value="CORE_R5F2"/>
+									<listOptionValue builtIn="false" value="_DEBUG_=1"/>
+									<listOptionValue builtIn="false" value="NET_PROFILE_AM64X_BUILD"/>
+									<listOptionValue builtIn="false" value="NET_PORT_AM64X"/>
+								</option>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.GENERATE_DWARF_DEBUG.2083509680" name="Generate DWARF debug" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.GENERATE_DWARF_DEBUG" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.GENERATE_DWARF_DEBUG.G_LOWERCASE" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.WALL.1050069895" name="Enable most warning messages (-Wall)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.WALL" value="true" valueType="boolean"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.WNO_.467586000" name="Disable specified category of warning diagnostics (-Wno-)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.WNO_" valueType="stringList">
+									<listOptionValue builtIn="false" value="gnu-variable-sized-type-not-at-end"/>
+									<listOptionValue builtIn="false" value="extra"/>
+									<listOptionValue builtIn="false" value="unused-function"/>
+								</option>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__C_SRCS.1812494342" name="C Sources" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__C_SRCS"/>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__CPP_SRCS.1644547908" name="C++ Sources" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__CPP_SRCS"/>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__ASM_SRCS.1967696223" name="Assembly Sources" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__ASM_SRCS"/>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__ASM2_SRCS.1416910472" name="Assembly Sources" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__ASM2_SRCS"/>
+							</tool>
+							<tool id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.linkerDebug.247285001" name="Arm Linker" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.linkerDebug">
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.MAP_FILE.1613368215" name="Link information (map) listed into &lt;file&gt; (--map_file, -m)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.MAP_FILE" value="${ProjName}.${ConfigName}.map" valueType="string"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.OUTPUT_FILE.2093231503" name="Specify output file name (--output_file, -o)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.OUTPUT_FILE" value="${ProjName}.out" valueType="string"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.LIBRARY.1884971334" name="Include library file or command file as input (--library, -l)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.LIBRARY" valueType="libs"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.SEARCH_PATH.1273196649" name="Add &lt;dir&gt; to library search path (--search_path, -i)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.SEARCH_PATH" valueType="libPaths">
+									<listOptionValue builtIn="false" value="${CG_TOOL_ROOT}/lib"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/linker"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DEFINE.1817544373" name="Pre-define preprocessor macro _name_ to _value_ (--define)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DEFINE" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="CORE_R5F2"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DIAG_SUPPRESS.617819034" name="Suppress diagnostic &lt;id&gt; (--diag_suppress)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DIAG_SUPPRESS" valueType="stringList">
+									<listOptionValue builtIn="false" value="10063"/>
+								</option>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DIAG_WRAP.1858098436" name="Wrap diagnostic messages (--diag_wrap)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DIAG_WRAP" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DIAG_WRAP.off" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DISPLAY_ERROR_NUMBER.307872777" name="Emit diagnostic identifier numbers (--display_error_number)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DISPLAY_ERROR_NUMBER" value="true" valueType="boolean"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.XML_LINK_INFO.1593432660" name="Detailed link information data-base into &lt;file&gt; (--xml_link_info, -xml_link_info)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.XML_LINK_INFO" value="${ProjName}_linkInfo.xml" valueType="string"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.INITIALIZATION_MODEL.1523341761" name="Initialization model" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.INITIALIZATION_MODEL" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.INITIALIZATION_MODEL.RAM_MODEL" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.ZERO_INIT.715199672" name="Zero initialize ELF uninitialized sections (--zero_init)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.ZERO_INIT" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.ZERO_INIT.on" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.USE_MEMCPY.1572419050" name="Choose between fast and slow version of memcpy (--use_memcpy)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.USE_MEMCPY" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.USE_MEMCPY.fast" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.USE_MEMSET.2018818986" name="Choose between fast and slow version of memset (--use_memset)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.USE_MEMSET" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.USE_MEMSET.fast" valueType="enumerated"/>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exeLinker.inputType__CMD_SRCS.2026477909" name="Linker Command Files" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exeLinker.inputType__CMD_SRCS"/>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exeLinker.inputType__CMD2_SRCS.797459894" name="Linker Command Files" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exeLinker.inputType__CMD2_SRCS"/>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exeLinker.inputType__GEN_CMDS.1461723278" name="Generated Linker Command Files" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exeLinker.inputType__GEN_CMDS"/>
+							</tool>
+							<tool id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.hex.1533821700" name="Arm Hex Utility" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.hex"/>
+							<tool id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.objcopy.394073724" name="Arm Objcopy Utility" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.objcopy"/>
+							<tool id="com.ti.ccstudio.buildDefinitions.sysConfig.1381696646" name="SysConfig" superClass="com.ti.ccstudio.buildDefinitions.sysConfig">
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="com.ti.ccstudio.buildDefinitions.sysConfig.PRODUCTS.1459738453" name="Root system config meta data file in a product or SDK (-s, --product)" superClass="com.ti.ccstudio.buildDefinitions.sysConfig.PRODUCTS" valueType="stringList"/>
+								<option id="com.ti.ccstudio.buildDefinitions.sysConfig.CONTEXT.103302526" name="Name of the context (core name or 'system') to target (-e, --context)" superClass="com.ti.ccstudio.buildDefinitions.sysConfig.CONTEXT" value="r5fss0-1" valueType="string"/>
+								<option id="com.ti.ccstudio.buildDefinitions.sysConfig.DIRECTORY_MODE.1279665673" name="Mode" superClass="com.ti.ccstudio.buildDefinitions.sysConfig.DIRECTORY_MODE" value="com.ti.ccstudio.buildDefinitions.sysConfig.DIRECTORY_MODE.manual" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.sysConfig.OUTPUT_DIR__MANUAL.1372316438" name="Output directory for generated content (-o, --output)" superClass="com.ti.ccstudio.buildDefinitions.sysConfig.OUTPUT_DIR__MANUAL" value="../bsp/" valueType="string"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.sysConfig.OTHER_FLAGS.1709533514" name="Other flags" superClass="com.ti.ccstudio.buildDefinitions.sysConfig.OTHER_FLAGS" valueType="stringList">
+									<listOptionValue builtIn="false" value="--part Default"/>
+									<listOptionValue builtIn="false" value="--package ALV"/>
+								</option>
+							</tool>
+						</toolChain>
+					</folderInfo>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+		</cconfiguration>
+		<cconfiguration id="com.ti.ccstudio.buildDefinitions.TMS470.Debug.479485251.524061159.1129714903.979522311">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.ti.ccstudio.buildDefinitions.TMS470.Debug.479485251.524061159.1129714903.979522311" moduleId="org.eclipse.cdt.core.settings" name="Release">
+				<externalSettings/>
+				<extensions>
+					<extension id="com.ti.ccstudio.binaryparser.CoffParser" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="com.ti.ccstudio.errorparser.CoffErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="com.ti.ccstudio.errorparser.SysConfigErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactExtension="out" artifactName="${ProjName}" buildProperties="" cleanCommand="${CG_CLEAN_CMD}" description="" id="com.ti.ccstudio.buildDefinitions.TMS470.Debug.479485251.524061159.1129714903.979522311" name="Release" parent="com.ti.ccstudio.buildDefinitions.TMS470.Debug" postbuildStep="$(MAKE) -C ${CCS_PROJECT_DIR} -f ../../CPEMC_2A/tools/make_image.mk PROFILE=${ConfigName} OUTNAME=${BuildArtifactFileBaseName} CORE_ID=6 TOOL_PATH=../../CPEMC_2A/tools all;" prebuildStep="$(MAKE) -C ${CCS_PROJECT_DIR}/../../CPEMC_2A -f update_code_version.mk PROJECT_DIR=${CCS_PROJECT_DIR} PROFILE=${ConfigName};">
+					<folderInfo id="com.ti.ccstudio.buildDefinitions.TMS470.Debug.479485251.524061159.1129714903.979522311." name="/" resourcePath="">
+						<toolChain id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.DebugToolchain.2007810409" name="TI Build Tools" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.DebugToolchain" targetTool="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.linkerDebug.1851282263">
+							<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.core.OPT_TAGS.1752309689" superClass="com.ti.ccstudio.buildDefinitions.core.OPT_TAGS" valueType="stringList">
+								<listOptionValue builtIn="false" value="DEVICE_CONFIGURATION_ID=Cortex R.AM64x"/>
+								<listOptionValue builtIn="false" value="DEVICE_CORE_ID=MAIN_PULSAR_Cortex_R5_0_0"/>
+								<listOptionValue builtIn="false" value="DEVICE_ENDIANNESS=little"/>
+								<listOptionValue builtIn="false" value="OUTPUT_FORMAT=ELF"/>
+								<listOptionValue builtIn="false" value="RUNTIME_SUPPORT_LIBRARY="/>
+								<listOptionValue builtIn="false" value="CCS_MBS_VERSION=6.1.3"/>
+								<listOptionValue builtIn="false" value="PRODUCTS="/>
+								<listOptionValue builtIn="false" value="LINKER_COMMAND_FILE=linker.cmd"/>
+								<listOptionValue builtIn="false" value="PRODUCT_MACRO_IMPORTS={}"/>
+								<listOptionValue builtIn="false" value="OUTPUT_TYPE=executable"/>
+							</option>
+							<option id="com.ti.ccstudio.buildDefinitions.core.OPT_CODEGEN_VERSION.270917495" name="Compiler version" superClass="com.ti.ccstudio.buildDefinitions.core.OPT_CODEGEN_VERSION" value="TICLANG_2.1.3.LTS" valueType="string"/>
+							<targetPlatform id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.targetPlatformDebug.1168377490" name="Platform" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.targetPlatformDebug"/>
+							<builder arguments="-j 32 -s" buildPath="${BuildDirectory}" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.builderDebug.798637979" keepEnvironmentInBuildfile="false" name="GNU Make" parallelBuildOn="true" parallelizationNumber="optimal" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.builderDebug"/>
+							<tool id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.compilerDebug.2099733272" name="Arm Compiler" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.compilerDebug">
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MCPU.53537254" name="Select ARM processor variant (-mcpu)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MCPU" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MCPU.cortex-r5" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MFLOAT_ABI.1114406063" name="Select assumed floating-point ABI (-mfloat-abi)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MFLOAT_ABI" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MFLOAT_ABI.hard" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MFPU.1875971501" name="Select floating-point hardware processor (-mfpu)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MFPU" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.MFPU.vfpv3-d16" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.ENDIAN_NESS__BIG_LITTLE.1137612423" name="Endian-ness (big/little) [See 'General' page to edit]" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.ENDIAN_NESS__BIG_LITTLE" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.ENDIAN_NESS__BIG_LITTLE.MLITTLE_ENDIAN" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.SELECT_PROCESSOR_MODE__ARM_THUMB.1608173971" name="Select processor mode (arm/thumb)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.SELECT_PROCESSOR_MODE__ARM_THUMB" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.SELECT_PROCESSOR_MODE__ARM_THUMB.MTHUMB" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.OPT_LEVEL.244718559" name="Select optimization paradigm/level (-O)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.OPT_LEVEL" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.OPT_LEVEL.2" valueType="enumerated"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.INCLUDE_PATH.876820766" name="Add dir to #include search path (-I)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.INCLUDE_PATH" valueType="includePath">
+									<listOptionValue builtIn="false" value="${CG_TOOL_ROOT}/include/c"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/app"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/linker"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/board"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/board/multiCoreEeprom"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/board/multiCoreFlash"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/board/uart"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/bsp/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/drivers"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/drivers/hw_include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/kernel"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/kernel/dpl"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/kernel/nortos/dpl"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/analog_data_samp/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/can_ipc/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/enet_ipc/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/file_system/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/interrupt/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/ipc_common/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/led/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/net_protocol_prog/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/pcie/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/report_manage/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/setting_manage/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/setpoint_manager/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/irig_b/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/platform/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/common_func_sub_prog/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/net_storm_filter/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/ecc_aggregators/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/cfg_file_prase/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/spi/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/wdg_monitor/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/common/middleware/ipc_data_drv/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/DIO_lib_prog"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/DIO_lib_prog/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/SpecialFWLib/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PlatformCommIntf_lib/include"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode/inc"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode/platform"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode/platform/tcp"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode/platform/oem"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode/net_interface"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/PSCode/flash_interface"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/SmartPLC/inc"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/optional_lib/PSCode_lib_prog/SmartPLC/platform/inc"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.DEFINE.1579720443" name="Pre-define NAME (-D)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.DEFINE" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="SOC_AM64X"/>
+									<listOptionValue builtIn="false" value="CPU_PLATFORM_TI6442"/>
+									<listOptionValue builtIn="false" value="CORE_R5F2"/>
+									<listOptionValue builtIn="false" value="_DEBUG_=1"/>
+									<listOptionValue builtIn="false" value="NET_PROFILE_AM64X_BUILD"/>
+									<listOptionValue builtIn="false" value="NET_PORT_AM64X"/>
+								</option>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.GENERATE_DWARF_DEBUG.1129294417" name="Generate DWARF debug" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.GENERATE_DWARF_DEBUG" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.GENERATE_DWARF_DEBUG.G_LOWERCASE" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.WALL.1539473079" name="Enable most warning messages (-Wall)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.WALL" value="true" valueType="boolean"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.WNO_.285362566" name="Disable specified category of warning diagnostics (-Wno-)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compilerID.WNO_" valueType="stringList">
+									<listOptionValue builtIn="false" value="gnu-variable-sized-type-not-at-end"/>
+									<listOptionValue builtIn="false" value="extra"/>
+									<listOptionValue builtIn="false" value="unused-function"/>
+								</option>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__C_SRCS.1170250376" name="C Sources" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__C_SRCS"/>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__CPP_SRCS.1167384972" name="C++ Sources" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__CPP_SRCS"/>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__ASM_SRCS.844620945" name="Assembly Sources" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__ASM_SRCS"/>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__ASM2_SRCS.556495376" name="Assembly Sources" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.compiler.inputType__ASM2_SRCS"/>
+							</tool>
+							<tool id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.linkerDebug.1860434518" name="Arm Linker" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exe.linkerDebug">
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.MAP_FILE.690822715" name="Link information (map) listed into &lt;file&gt; (--map_file, -m)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.MAP_FILE" value="${ProjName}.${ConfigName}.map" valueType="string"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.OUTPUT_FILE.1680666223" name="Specify output file name (--output_file, -o)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.OUTPUT_FILE" value="${ProjName}.out" valueType="string"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.LIBRARY.672483978" name="Include library file or command file as input (--library, -l)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.LIBRARY" valueType="libs"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.SEARCH_PATH.1690824499" name="Add &lt;dir&gt; to library search path (--search_path, -i)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.SEARCH_PATH" valueType="libPaths">
+									<listOptionValue builtIn="false" value="${CG_TOOL_ROOT}/lib"/>
+									<listOptionValue builtIn="false" value="${PROJECT_ROOT}/../../CPEMC_2A/linker"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DEFINE.569783391" name="Pre-define preprocessor macro _name_ to _value_ (--define)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DEFINE" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="CORE_R5F2"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DIAG_SUPPRESS.821169162" name="Suppress diagnostic &lt;id&gt; (--diag_suppress)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DIAG_SUPPRESS" valueType="stringList">
+									<listOptionValue builtIn="false" value="10063"/>
+								</option>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DIAG_WRAP.1990111455" name="Wrap diagnostic messages (--diag_wrap)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DIAG_WRAP" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DIAG_WRAP.off" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DISPLAY_ERROR_NUMBER.612508630" name="Emit diagnostic identifier numbers (--display_error_number)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.DISPLAY_ERROR_NUMBER" value="true" valueType="boolean"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.XML_LINK_INFO.528295837" name="Detailed link information data-base into &lt;file&gt; (--xml_link_info, -xml_link_info)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.XML_LINK_INFO" value="${ProjName}_linkInfo.xml" valueType="string"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.INITIALIZATION_MODEL.1545348650" name="Initialization model" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.INITIALIZATION_MODEL" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.INITIALIZATION_MODEL.RAM_MODEL" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.ZERO_INIT.1439368866" name="Zero initialize ELF uninitialized sections (--zero_init)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.ZERO_INIT" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.ZERO_INIT.on" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.USE_MEMCPY.2132769724" name="Choose between fast and slow version of memcpy (--use_memcpy)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.USE_MEMCPY" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.USE_MEMCPY.fast" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.USE_MEMSET.1036670097" name="Choose between fast and slow version of memset (--use_memset)" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.USE_MEMSET" value="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.linkerID.USE_MEMSET.fast" valueType="enumerated"/>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exeLinker.inputType__CMD_SRCS.153033272" name="Linker Command Files" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exeLinker.inputType__CMD_SRCS"/>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exeLinker.inputType__CMD2_SRCS.1467048254" name="Linker Command Files" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exeLinker.inputType__CMD2_SRCS"/>
+								<inputType id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exeLinker.inputType__GEN_CMDS.1969442094" name="Generated Linker Command Files" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.exeLinker.inputType__GEN_CMDS"/>
+							</tool>
+							<tool id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.hex.1207745367" name="Arm Hex Utility" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.hex"/>
+							<tool id="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.objcopy.412867345" name="Arm Objcopy Utility" superClass="com.ti.ccstudio.buildDefinitions.TMS470_TICLANG_2.1.objcopy"/>
+							<tool id="com.ti.ccstudio.buildDefinitions.sysConfig.547612062" name="SysConfig" superClass="com.ti.ccstudio.buildDefinitions.sysConfig">
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="com.ti.ccstudio.buildDefinitions.sysConfig.PRODUCTS.1329201620" name="Root system config meta data file in a product or SDK (-s, --product)" superClass="com.ti.ccstudio.buildDefinitions.sysConfig.PRODUCTS" valueType="stringList"/>
+								<option id="com.ti.ccstudio.buildDefinitions.sysConfig.CONTEXT.557962116" name="Name of the context (core name or 'system') to target (-e, --context)" superClass="com.ti.ccstudio.buildDefinitions.sysConfig.CONTEXT" value="r5fss0-1" valueType="string"/>
+								<option id="com.ti.ccstudio.buildDefinitions.sysConfig.DIRECTORY_MODE.1492169956" name="Mode" superClass="com.ti.ccstudio.buildDefinitions.sysConfig.DIRECTORY_MODE" value="com.ti.ccstudio.buildDefinitions.sysConfig.DIRECTORY_MODE.manual" valueType="enumerated"/>
+								<option id="com.ti.ccstudio.buildDefinitions.sysConfig.OUTPUT_DIR__MANUAL.2074737251" name="Output directory for generated content (-o, --output)" superClass="com.ti.ccstudio.buildDefinitions.sysConfig.OUTPUT_DIR__MANUAL" value="../bsp/" valueType="string"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.ti.ccstudio.buildDefinitions.sysConfig.OTHER_FLAGS.1546585523" name="Other flags" superClass="com.ti.ccstudio.buildDefinitions.sysConfig.OTHER_FLAGS" valueType="stringList">
+									<listOptionValue builtIn="false" value="--part Default"/>
+									<listOptionValue builtIn="false" value="--package ALV"/>
+								</option>
+							</tool>
+						</toolChain>
+					</folderInfo>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+		</cconfiguration>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders"/>
+	<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+		<project id="enet_icssg_tcpserver_am64x-evm_r5fss0-0_freertos_ti-arm-clang.com.ti.ccstudio.buildDefinitions.TMS470.ProjectType.1946549283" name="TMS470" projectType="com.ti.ccstudio.buildDefinitions.TMS470.ProjectType"/>
+	</storageModule>
+	<storageModule moduleId="scannerConfiguration"/>
+	<storageModule moduleId="org.eclipse.cdt.make.core.buildtargets"/>
+</cproject>
