@@ -87,6 +87,8 @@ void init_FT3Sub_NanRui_24Bit_1Road_100K_20M(ft3_cfg_use_t	*p_FT3Sub_cfg,FT3SUB_
 	}
     p_FT3Sub_cfg->monitor_samp_slow_mode			=	0;								// 均匀抽点  
 	p_FT3Sub_cfg->monitor_samp_slow_point			=	p_FT3Sub_samp_frame_cfg->FT3_Sub_Extract_point_number;		//抽点数，25点抽1点
+	p_FT3Sub_cfg->DevName = (uint8_t)p_FT3Sub_samp_frame_cfg->FT3_Sub_Appid;
+
 }
 
 
