@@ -377,8 +377,8 @@ int8 unpack_NanRui_24Bit_1Road_100K_FT3Sub(uint32 phy_FT3_Port_ID,const uint8 *p
 }
 
 volatile int32  FT3_samp_buff[1000];  // 通道1采样数据缓存
-volatile uint32 FT3_samp_wr_p = 0;                 // 采样数据写指针
-volatile uint8_t FT3__buff[30];  // 通道1采样数据缓存
+volatile uint32 FT3_samp_wr_p = 0;    // 采样数据写指针
+volatile uint8_t FT3__buff[30];  	  // 通道1数据缓存
 
 //南瑞继保100K24Bi的4通道规约
 //rec_ctpt_buff--接收数据缓存区指针
@@ -402,6 +402,7 @@ int8 unpack_NanRui_24Bit_4Road_100K_FT3Sub(uint32 phy_FT3_Port_ID,const uint8 *p
 	p_each_FT3Sub_comm_state_monitor_inf=&all_comm_state_monitor_inf.base.FT3_comm_state_monitor_inf[phy_FT3_Port_ID];
 	p_FT3_Sub_Pub_SvFrameCfg =&all_Src_SV_cfg.FT3_Sub_SvFrameCfg[phy_FT3_Port_ID];
 
+//保存一帧通道1的完整数据帧供调试查看
 	for (uint32 i = 0; i < 30; i++)
     {
         FT3__buff[i] = p_rec_FT3_Sub_buff[i];
@@ -422,7 +423,7 @@ int8 unpack_NanRui_24Bit_4Road_100K_FT3Sub(uint32 phy_FT3_Port_ID,const uint8 *p
 	p_each_port_FT3_sub_samp_src_lib->FT3Sub_wr_p++;
 	p_each_port_FT3_sub_samp_src_lib->FT3Sub_wr_p &=MAX_SAMP_BUFF_NUMBER;
 	p_each_port_FT3_sub_samp_src_lib->rec_report_number++;
-	p_each_port_FT3_sub_samp_src_lib->Road_num = 3;
+	p_each_port_FT3_sub_samp_src_lib->Road_num = 4;
 
 	p_each_Group_samp_FT3_sub_data_lib = &p_each_port_FT3_sub_samp_src_lib->each_time_FT3_Sub_sv_lib_data[p_each_port_FT3_sub_samp_src_lib->FT3Sub_wr_p];	
 //填数据	
