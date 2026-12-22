@@ -48,6 +48,7 @@ typedef struct _fpga_FT3Sub_monitor_info
 	uint32_t	ch1_q_err_interpolate_err_number;			//通道1品质异常导致未插值计数
 	uint32_t	ch2_q_err_interpolate_err_number;			//通道2品质异常导致未插值计数
 	uint32_t	ch3_q_err_interpolate_err_number;			//通道3品质异常导致未插值计数
+	uint32_t    logic_name_err_number;						//逻辑设备名错误计数
 
 	uint16_t	samp_lost_interpolate_ok_number_old;			//丢点但插值正常计数值
 	uint16_t	samp_lost_interpolate_err_number_old;			//丢点导致无法插值计数值
@@ -57,6 +58,8 @@ typedef struct _fpga_FT3Sub_monitor_info
 	uint8_t		ch2_q_err_interpolate_err_number_old;			//通道2品质异常导致未插值计数
 	uint8_t		ch3_q_err_interpolate_err_number_old;			//通道3品质异常导致未插值计数
 
+	uint8_t     logic_name_id;									//逻辑设备名
+	uint8_t     logic_name_err_number_old;						//逻辑设备名错误计数
 }fpga_FT3Sub_monitor_info_t;
 
 typedef struct _fpga_anolog_monitor_info

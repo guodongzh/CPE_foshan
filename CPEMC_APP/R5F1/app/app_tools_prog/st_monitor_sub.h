@@ -437,6 +437,7 @@ typedef TOOLS_MONITOR_ETH_COMM_STATE_BASE EACH_ETH_COMM_STATE_MONITOR_INF_STRUCT
 #define FT3SUB_CPU_REC_PERIOD_US			     5   // FT3Sub接收间隔us
 #define FT3SUB_CPU_REC_SAMP_STATE		         6   // FT3Sub接收状态
 #define FT3SUB_CPU_EQU_LOGIC_ID			         7   // FT3Sub逻辑设备序号,配置*104+报文
+#define FT3SUB_FPGA_LOGIC_NAME_ERR_NUMBER        8  // FPGA逻辑设备名错误次数
 
 #define FT3SUB_FPGA_REC_ERR_NUMBER               10  // FT3Sub的FPGA接收出错次数
 #define FT3SUB_FPGA_REC_ERR_LOCATION             11  // FT3Sub的FPGA接收出错定位

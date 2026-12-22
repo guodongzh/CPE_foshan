@@ -602,17 +602,20 @@ void input_monitor_FT3_comm_inf(uint32 FT3_port_ID)
     timestamp_new = (((timestamp_new-timestamp_old)*8)/1000)/(p_FT3Sub_samp_Frame_cfg->FT3_Sub_Extract_point_number+1);
 	p_FT3_comm_state_monitor_inf_dest->monitor_FT3_Sub_inf[FT3SUB_CPU_REC_PERIOD_US] = timestamp_new;
 	
-//CPU的FT3接收状态信息
-	p_FT3_comm_state_monitor_inf_dest->monitor_FT3_Sub_inf[FT3SUB_CPU_REC_SAMP_STATE] =p_each_port_FT3_sub_samp_src_lib->FT3Sub_rec_samp_state;
-//CPU的FT3Sub逻辑设备序号,配置*104+报文
-	temp_uint32 =p_FT3Sub_samp_Frame_cfg->FT3_Sub_Appid;
-	temp_uint32 = temp_uint32 * 0x10000;
-	temp_uint32 = temp_uint32 + p_each_port_FT3_sub_samp_src_lib->FT3Sub_rec_Equ_logic_ID;
-	p_FT3_comm_state_monitor_inf_dest->monitor_FT3_Sub_inf[FT3SUB_CPU_EQU_LOGIC_ID] =temp_uint32;
 //填写FPGA接收FT3Sub的信息
     // FPGA接收FT3出错次数
-    p_fpga_FT3Sub_monitor_src = &all_fpga_monitor_inf.fpga_FT3Sub_monitor[FT3_port_ID];  
-	p_fpga_gen_com_monitor_src = &all_fpga_monitor_inf.fpga_port_monitor[16+FT3_port_ID];
+    p_fpga_FT3Sub_monitor_src = &all_fpga_monitor_inf.fpga_FT3Sub_monitor[FT3_port_ID];
+    p_fpga_gen_com_monitor_src = &all_fpga_monitor_inf.fpga_port_monitor[16+FT3_port_ID];
+//CPU的FT3接收状态信息
+	p_FT3_comm_state_monitor_inf_dest->monitor_FT3_Sub_inf[FT3SUB_CPU_REC_SAMP_STATE] =p_each_port_FT3_sub_samp_src_lib->FT3Sub_rec_samp_state;
+//CPU的FT3Sub逻辑设备序号,配置*104+CPU接收到的*104+FPGA接收到的
+	temp_uint32 =p_FT3Sub_samp_Frame_cfg->FT3_Sub_Appid;
+	temp_uint32 = temp_uint32 << 8;
+	temp_uint32 = temp_uint32 + p_each_port_FT3_sub_samp_src_lib->FT3Sub_rec_Equ_logic_ID;
+	temp_uint32 = temp_uint32 << 8;
+	temp_uint32 = temp_uint32 + p_fpga_FT3Sub_monitor_src->logic_name_id;
+	p_FT3_comm_state_monitor_inf_dest->monitor_FT3_Sub_inf[FT3SUB_CPU_EQU_LOGIC_ID] =temp_uint32;
+
 
 // FPGA接收出错计数
     p_FT3_comm_state_monitor_inf_dest->monitor_FT3_Sub_inf[FT3SUB_FPGA_REC_ERR_NUMBER] = p_fpga_gen_com_monitor_src->fpga_err_cnt;
@@ -636,6 +639,9 @@ void input_monitor_FT3_comm_inf(uint32 FT3_port_ID)
 
 // FT3Sub的FPGA的CH4品质异常无插值次数
     p_FT3_comm_state_monitor_inf_dest->monitor_FT3_Sub_inf[FT3SUB_FPGA_CH3_INVALID_INTERPOLATE_ERR_NUMBER] =p_fpga_FT3Sub_monitor_src->ch3_q_err_interpolate_err_number;
+
+    // FPGA接收逻辑设备名错误累计次数
+    p_FT3_comm_state_monitor_inf_dest->monitor_FT3_Sub_inf[FT3SUB_FPGA_LOGIC_NAME_ERR_NUMBER] = p_fpga_FT3Sub_monitor_src->logic_name_err_number;
 
 }
 #endif

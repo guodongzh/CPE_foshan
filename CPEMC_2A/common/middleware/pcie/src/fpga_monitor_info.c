@@ -73,6 +73,14 @@ void fpga_monitor_info_update(train_header_rx_t *header)
 			temp_uint16 = header->fbk_data[3]-fpga_monitor_inf->fpga_FT3Sub_monitor[(data_id -64)/2].samp_OK_interpolate_OK_number_old;
 			fpga_monitor_inf->fpga_FT3Sub_monitor[(data_id -64)/2].samp_OK_interpolate_OK_number+= temp_uint16;
 			fpga_monitor_inf->fpga_FT3Sub_monitor[(data_id -64)/2].samp_OK_interpolate_OK_number_old = header->fbk_data[3];
+//接收逻辑设备名及错误计数
+			// 接收的逻辑设备名，bit0~7
+			fpga_monitor_inf->fpga_FT3Sub_monitor[(data_id - 64)/2].logic_name_id = (header->fbk_data[4] & 0xff);
+			// 接收的逻辑设备名错误计数，bit8~15
+			temp_uint8 = (header->fbk_data[4] >> 8) & 0xff;
+			temp_uint8 = temp_uint8 - fpga_monitor_inf->fpga_FT3Sub_monitor[(data_id - 64)/2].logic_name_err_number_old;
+			fpga_monitor_inf->fpga_FT3Sub_monitor[(data_id - 64)/2].logic_name_err_number += temp_uint8;
+			fpga_monitor_inf->fpga_FT3Sub_monitor[(data_id - 64)/2].logic_name_err_number_old = (header->fbk_data[4] >> 8) & 0xff;
 		}
 		else								//奇数dada_id
 		{
