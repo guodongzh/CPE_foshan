@@ -301,6 +301,7 @@ uint32	AD_samp_period_us=10;
 #endif
 
 	p_mu_geth_tx_cfg->geth_point_delay.bits.GethTxDelay=(max_delay_samp_point +1)*AD_samp_period_us*10 + 166;		//AD转换+插值花费16.6us 以100ns为单位
+	p_mu_geth_tx_cfg->geth_point_delay.bits.GethTxDelay = p_mu_geth_tx_cfg->geth_point_delay.bits.GethTxDelay /10;	//以1us为单位
 
 	
 	for(loop_road=0;loop_road<48;loop_road++)
